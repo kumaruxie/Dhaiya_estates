@@ -186,15 +186,47 @@ export const CORRIDOR_ITEMS: CorridorItem[] = [
   },
 ];
 
+export interface WhySceneImage {
+  src: string;
+  alt: string;
+  title: string;
+  subtitle: string;
+}
+
+export interface HeritageFrame {
+  number: string;
+  tag: string;
+  title: string;
+  description: string;
+  src: string;
+  alt: string;
+  caption: string;
+}
+
 export const WHY_DAHIYA_DATA = {
-  image: './images/moosi-chhatri.jpg',
-  imageAlt:
-    'Moosi Maharani ki Chhatri, Alwar City Palace, and Bala Quila Fort atop the Aravalli hills in Alwar',
-  overlayTitle: 'Grounded in heritage.',
-  overlaySubtitle: 'ALWAR · SARISKA · ARAVALLI',
   eyebrow: 'WHY DAHIYA ESTATES',
   headingLine1: 'Confidence,',
   headingLine2: 'built into the land.',
+  scenes: [
+    {
+      src: './images/moosi-chhatri.jpg',
+      alt: 'Moosi Maharani ki Chhatri, Alwar City Palace, and Bala Quila Fort atop the Aravalli hills in Alwar',
+      title: 'Grounded in heritage.',
+      subtitle: 'ALWAR · CITY PALACE & CHHATRI',
+    },
+    {
+      src: './images/bhangarh-fort.jpg',
+      alt: 'Historic stone fort walls set against lush green Aravalli hills in Alwar district',
+      title: 'On-ground familiarity.',
+      subtitle: 'SARISKA · DHADIKAR · ARAVALLI',
+    },
+    {
+      src: './images/aravalli-alwar.jpg',
+      alt: 'Stone parapet road winding along the Aravalli hills and Alwar forest reserve',
+      title: 'Designed for permanence.',
+      subtitle: 'KHAIRTHAL · TATARPUR · ALWAR',
+    },
+  ] as WhySceneImage[],
   pillars: [
     {
       number: '01',
@@ -221,26 +253,48 @@ export const HERITAGE_DATA = {
   eyebrow: 'A HERITAGE OF LAND',
   headingLine1: 'Rooted here.',
   headingLine2: 'Looking ahead.',
-  description:
-    'Inspired by Alwar’s stone forts, royal palaces and timeless Aravalli terrain—where heritage architecture meets enduring land stewardship.',
-  images: [
+  frames: [
     {
+      number: '01',
+      tag: 'SARISKA VALLEY · ARAVALLI',
+      title: 'Rooted in ancient hills.',
+      description:
+        'From elevated fort battlements to forested valleys, Alwar terrain carries centuries of natural presence and permanence.',
+      src: './images/sariska-view.jpg',
+      alt: 'Panoramic view from an Aravalli hill fort over the Sariska valley and lake in Alwar, Rajasthan',
+      caption: 'Sariska Reserve & Aravalli Ridge',
+    },
+    {
+      number: '02',
+      tag: 'BALA QUILA · ALWAR FORT',
+      title: 'Stone built for centuries.',
+      description:
+        'Sandstone courtyards, arched pavilions and enduring Rajput masonry inspire how we shape multi-generational estates.',
       src: './images/bala-quila-1.jpg',
       alt: 'Courtyard and sandstone arches of Bala Quila (Alwar Fort) in Rajasthan',
-      caption: 'Bala Quila (Alwar Fort)',
-      featured: true,
+      caption: 'Bala Quila Courtyard, Alwar',
     },
     {
-      src: './images/bhangarh-fort.jpg',
-      alt: 'Historic stone fort walls set against lush green Aravalli hills in Alwar district',
-      caption: 'Alwar Stone Fortifications',
+      number: '03',
+      tag: 'DHADIKAR & SARISKA BELT',
+      title: 'Secluded sanctuary land.',
+      description:
+        'Quiet Aravalli ridges near Dhadikar Fort where private farmhouses and heritage retreats live in harmony with forest cover.',
+      src: './images/sariska-kankwari.jpg',
+      alt: 'Historic hill fort surrounded by forested Aravalli hills in Sariska Tiger Reserve, Alwar',
+      caption: 'Kankwari & Dhadikar Hill Belt',
     },
     {
-      src: './images/aravalli-alwar.jpg',
-      alt: 'Stone parapet road winding along the Aravalli hills and Alwar forest reserve',
-      caption: 'Aravalli Hill Approach, Alwar',
+      number: '04',
+      tag: 'KHAIRTHAL & TATARPUR',
+      title: 'Fertile acreage for generations.',
+      description:
+        'Cultivated agricultural plains and high-access growth corridors verified through clean revenue records and clear boundaries.',
+      src: './images/rajasthan-farmland.jpg',
+      alt: 'Cultivated mustard and green agricultural fields beneath the Aravalli hills in Alwar district, Rajasthan',
+      caption: 'Khairthal–Tatarpur Agricultural Plains',
     },
-  ] as HeritageImage[],
+  ] as HeritageFrame[],
 };
 
 export const SCOPE_ITEMS = [

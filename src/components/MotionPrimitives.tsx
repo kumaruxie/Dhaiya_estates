@@ -17,9 +17,9 @@ import {
 export const EDITORIAL_EASE = [0.22, 1, 0.36, 1] as const;
 
 export const SPRING_SCROLL = {
-  stiffness: 90,
+  stiffness: 110,
   damping: 26,
-  mass: 0.85,
+  mass: 0.65,
   restDelta: 0.0005,
 } as const;
 
