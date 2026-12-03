@@ -399,7 +399,7 @@ export const POLICIES: Record<PolicyKey, PolicyContent> = {
     sections: [
       {
         heading: 'Information We Collect',
-        body: 'When you submit an enquiry on dahiyaestates.com, we collect only your name, phone number and land interest category so our advisory team can respond to your request.',
+        body: 'When you submit an enquiry on dahiyaestates.info, we collect only your name, phone number and land interest category so our advisory team can respond to your request.',
       },
       {
         heading: 'How We Use Your Details',

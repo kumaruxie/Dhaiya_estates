@@ -49,7 +49,7 @@ export function Footer({ onOpenPolicy }: FooterProps) {
             </button>
           </div>
 
-          <p>dahiyaestates.com · Building Landmarks. Creating Legacies.</p>
+          <p>dahiyaestates.info · Building Landmarks. Creating Legacies.</p>
         </div>
       </div>
     </footer>
